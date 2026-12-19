@@ -2,7 +2,7 @@ name: Spring_Boot_build_and_deploy
 on:
   push:
     branches:
-      - main
+      - master
 env:
   IMAGE_NAME: spring-boot-app
 
